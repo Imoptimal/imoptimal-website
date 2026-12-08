@@ -1180,7 +1180,7 @@ a:hover {
         width: 90% !important;
     }
 
-        #landing-page.cro .custom-content .text p {
+        #landing-page.cro .custom-content {
             max-width: 90%;
         }
 }
