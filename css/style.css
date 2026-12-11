@@ -745,8 +745,10 @@ a:hover {
 #landing-page.cro .custom-content>div {
     display: flex;
 }
+
 #landing-page.cro .custom-content .full-content {
     text-align: center;
+    max-width: 98vw !important;
 }
 
 #landing-page .nav a,
@@ -830,11 +832,6 @@ a:hover {
     max-width: 600px;
     box-shadow: 10px 10px grey;
     padding: 10px;
-}
-
-#landing-page.cro div.text,
-#landing-page.cro img {
-    max-width: 98vw !important;
 }
 
 /* 3. Footer */
