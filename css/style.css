@@ -749,9 +749,6 @@ a:hover {
     text-align: center;
 }
 
-#landing-page.cro .custom-content {
-    max-width: 98%;
-}
 #landing-page .nav a,
 #landing-page .content-overview a {
     text-decoration: none;
@@ -833,6 +830,11 @@ a:hover {
     max-width: 600px;
     box-shadow: 10px 10px grey;
     padding: 10px;
+}
+
+#landing-page.cro p,
+#landing-page.cro img {
+    max-width: 98% important!;
 }
 
 /* 3. Footer */
@@ -1179,8 +1181,10 @@ a:hover {
     .section.just-text p {
         width: 90% !important;
     }
+    
+    #landing-page.cro p,
+    #landing-page.cro img {
+      max-width: 90% important!;
+    }
 
-        #landing-page.cro .custom-content {
-            max-width: 90%;
-        }
 }
