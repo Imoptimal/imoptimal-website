@@ -832,7 +832,7 @@ a:hover {
     padding: 10px;
 }
 
-#landing-page.cro p,
+#landing-page.cro div.text,
 #landing-page.cro img {
     max-width: 98vw !important;
 }
@@ -1182,7 +1182,7 @@ a:hover {
         width: 90% !important;
     }
     
-    #landing-page.cro p,
+    #landing-page.cro div.text,
     #landing-page.cro img {
       max-width: 90vw !important;
     }
