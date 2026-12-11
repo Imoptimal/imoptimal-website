@@ -834,7 +834,7 @@ a:hover {
 
 #landing-page.cro p,
 #landing-page.cro img {
-    max-width: 98% important!;
+    max-width: 98vw important!;
 }
 
 /* 3. Footer */
@@ -1184,7 +1184,7 @@ a:hover {
     
     #landing-page.cro p,
     #landing-page.cro img {
-      max-width: 90% important!;
+      max-width: 90vw important!;
     }
 
 }
