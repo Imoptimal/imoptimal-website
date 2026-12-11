@@ -1178,10 +1178,5 @@ a:hover {
     .section.just-text p {
         width: 90% !important;
     }
-    
-    #landing-page.cro div.text,
-    #landing-page.cro img {
-      max-width: 90vw !important;
-    }
 
 }
