@@ -748,7 +748,7 @@ a:hover {
 
 #landing-page.cro .custom-content .full-content {
     text-align: center;
-    max-width: 98vw !important;
+    max-width: 100%;
 }
 
 #landing-page .nav a,
