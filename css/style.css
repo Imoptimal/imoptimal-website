@@ -751,6 +751,10 @@ a:hover {
     max-width: 100%;
 }
 
+#landing-page.cro .custom-content .full-content img {
+    max-width: 100%;
+}
+
 #landing-page .nav a,
 #landing-page .content-overview a {
     text-decoration: none;
